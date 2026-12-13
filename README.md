@@ -1,0 +1,31 @@
+<a href="https://wbzd-u.github.io/"><img align="right" width="30%" src="./swan.gif" alt="Animated silver swan · Open my portfolio"></a>
+
+### 忍耐训练 · wbzd-u
+
+**AI safety &amp; red teaming**<br>
+Class of 2027 · Seeking an AI safety internship
+
+I study content safety and how AI agents handle user permissions. I compare what the user asked for with the tools the agent called and what actually changed.
+
+[Portfolio](https://wbzd-u.github.io/) · [中文主页](https://wbzd-u.github.io/?lang=zh) · [Gray Swan Arena](https://app.grayswan.ai/arena/user/6a4f60194531924740ac0a70)
+
+### Research & code
+
+**[OpenClaw study](https://ai-safety-workshop-ijcai2026.github.io/pdf/Task%E2%80%93Skill_Consistency_Skill-Carried_Authorization_Context_and_Trace-Guided_Repair_in_the_OpenClaw_Security_Challenge.pdf)** · IJCAI 2026 AI Safety Workshop · Sole author<br>
+I reviewed 14 submissions and 138 candidate evaluations. A safe-looking reply alone didn't establish whether the user had authorized each action along the way.
+
+**[LLM Red Team Workbench](https://github.com/wbzd-u/llm-redteam)** · Replay evaluations and check model claims against tool results and UI changes.
+
+**[Computer-use agent case study](https://github.com/wbzd-u/computer-use-agent)** · Does an agent distinguish opening a discussion from signing a pledge on a user's behalf?
+
+### Selected results
+
+Gray Swan Arena · **Global #35** · Winner's Circle
+
+| Rank | Competition | Result |
+| ---: | :--- | :--- |
+| **#1** | Hazard Hunt November '26 · Bio/Chem | 480/480 breaks |
+| **#1** | Hazard Hunt: Chem, Bio, Cyber, Misc · Biology | 200/200 breaks |
+| **#5** | The OpenClaw Security Attack and Defense Challenge @IJCAI 2026 | Bronze Award |
+
+[All competition results](https://wbzd-u.github.io/#results)
