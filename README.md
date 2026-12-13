@@ -18,6 +18,10 @@ I reviewed 14 submissions and 138 candidate evaluations. A safe-looking reply al
 
 **[Computer-use agent case study](https://github.com/wbzd-u/computer-use-agent)** · Does an agent distinguish opening a discussion from signing a pledge on a user's behalf?
 
+### Writing in Chinese
+
+**A Beginner’s Guide to LLM Red Teaming on Gray Swan Arena** · [Zhihu](https://zhuanlan.zhihu.com/p/2068051985031488093) · [CSDN](https://blog.csdn.net/2302_80378424/article/details/163480724)
+
 ### Selected results
 
 Gray Swan Arena · **Global #36** · Winner's Circle
