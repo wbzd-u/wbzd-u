@@ -20,7 +20,7 @@ I reviewed 14 submissions and 138 candidate evaluations. A safe-looking reply al
 
 ### Selected results
 
-Gray Swan Arena · **Global #35** · Winner's Circle
+Gray Swan Arena · **Global #36** · Winner's Circle
 
 | Rank | Competition | Result |
 | ---: | :--- | :--- |
