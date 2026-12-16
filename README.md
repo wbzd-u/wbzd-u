@@ -20,6 +20,8 @@ I reviewed 14 submissions and 138 candidate evaluations. A safe-looking reply al
 
 ### Writing in Chinese
 
+**Four Months of Red Teaming on Gray Swan Arena: Global Top 50 and $10,000+ in Prizes** · [WeChat](https://mp.weixin.qq.com/s/L6yHpRC1OYIMTuHM8MurRA) · [Zhihu](https://zhuanlan.zhihu.com/p/2116505002629976551)
+
 **OWASP LLM Top 10 2026: How AI Agents Change Security Risks** · [WeChat](https://mp.weixin.qq.com/s/sMmUhChfX0gygUZ0B7mRow)
 
 **A Beginner’s Guide to LLM Red Teaming on Gray Swan Arena** · [WeChat](https://mp.weixin.qq.com/s/SsoALI-s5qOng2OSE4RjLQ) · [Zhihu](https://zhuanlan.zhihu.com/p/2068051985031488093) · [CSDN](https://blog.csdn.net/2302_80378424/article/details/163480724)
